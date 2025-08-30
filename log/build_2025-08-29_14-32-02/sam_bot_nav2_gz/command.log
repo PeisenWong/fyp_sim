@@ -1,0 +1,6 @@
+Invoking command in '/home/peisen/fyp_sim/build/sam_bot_nav2_gz': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/peisen/fyp_sim/src/navigation2_ignition_gazebo_example/src/sam_bot_nav2_gz -DCMAKE_INSTALL_PREFIX=/home/peisen/fyp_sim/install/sam_bot_nav2_gz
+Invoked command in '/home/peisen/fyp_sim/build/sam_bot_nav2_gz' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/peisen/fyp_sim/src/navigation2_ignition_gazebo_example/src/sam_bot_nav2_gz -DCMAKE_INSTALL_PREFIX=/home/peisen/fyp_sim/install/sam_bot_nav2_gz
+Invoking command in '/home/peisen/fyp_sim/build/sam_bot_nav2_gz': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/peisen/fyp_sim/build/sam_bot_nav2_gz -- -j8 -l8
+Invoked command in '/home/peisen/fyp_sim/build/sam_bot_nav2_gz' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/peisen/fyp_sim/build/sam_bot_nav2_gz -- -j8 -l8
+Invoking command in '/home/peisen/fyp_sim/build/sam_bot_nav2_gz': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/peisen/fyp_sim/build/sam_bot_nav2_gz
+Invoked command in '/home/peisen/fyp_sim/build/sam_bot_nav2_gz' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/peisen/fyp_sim/build/sam_bot_nav2_gz

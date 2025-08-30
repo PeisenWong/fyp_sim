@@ -1,0 +1,23 @@
+[0.005s] Invoking command in '/home/peisen/fyp_sim/build/ros_gz_example_gazebo': AMENT_PREFIX_PATH=/home/peisen/fyp_sim/install/ros_gz_example_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/peisen/fyp_sim/install/ros_gz_example_description:/opt/ros/humble GZ_SIM_RESOURCE_PATH=/home/peisen/fyp_sim/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake /home/peisen/fyp_sim/src/ros_gz_example_gazebo -DBUILD_TESTING=ON -DCMAKE_INSTALL_PREFIX=/home/peisen/fyp_sim/install/ros_gz_example_gazebo
+[0.013s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.103s] -- Found ros_gz_example_description: 0.0.0 (/home/peisen/fyp_sim/install/ros_gz_example_description/share/ros_gz_example_description/cmake)
+[0.111s] [31mCMake Error at CMakeLists.txt:13 (find_package):
+[0.111s]   By not providing "Findgz-cmake3.cmake" in CMAKE_MODULE_PATH this project
+[0.111s]   has asked CMake to find a package configuration file provided by
+[0.111s]   "gz-cmake3", but CMake did not find one.
+[0.111s] 
+[0.111s]   Could not find a package configuration file provided by "gz-cmake3" with
+[0.111s]   any of the following names:
+[0.111s] 
+[0.111s]     gz-cmake3Config.cmake
+[0.111s]     gz-cmake3-config.cmake
+[0.111s] 
+[0.111s]   Add the installation prefix of "gz-cmake3" to CMAKE_PREFIX_PATH or set
+[0.111s]   "gz-cmake3_DIR" to a directory containing one of the above files.  If
+[0.111s]   "gz-cmake3" provides a separate development package or SDK, be sure it has
+[0.111s]   been installed.
+[0.111s] 
+[0.111s] [0m
+[0.111s] -- Configuring incomplete, errors occurred!
+[0.111s] See also "/home/peisen/fyp_sim/build/ros_gz_example_gazebo/CMakeFiles/CMakeOutput.log".
+[0.113s] Invoked command in '/home/peisen/fyp_sim/build/ros_gz_example_gazebo' returned '1': AMENT_PREFIX_PATH=/home/peisen/fyp_sim/install/ros_gz_example_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/peisen/fyp_sim/install/ros_gz_example_description:/opt/ros/humble GZ_SIM_RESOURCE_PATH=/home/peisen/fyp_sim/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake /home/peisen/fyp_sim/src/ros_gz_example_gazebo -DBUILD_TESTING=ON -DCMAKE_INSTALL_PREFIX=/home/peisen/fyp_sim/install/ros_gz_example_gazebo

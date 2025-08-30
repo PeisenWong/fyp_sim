@@ -1,0 +1,9 @@
+/home/peisen/fyp_sim/build/sam_bot_nav2_gz/CMakeFiles/uninstall.dir
+/home/peisen/fyp_sim/build/sam_bot_nav2_gz/CMakeFiles/sam_bot_nav2_gz_uninstall.dir
+/home/peisen/fyp_sim/build/sam_bot_nav2_gz/CMakeFiles/test.dir
+/home/peisen/fyp_sim/build/sam_bot_nav2_gz/CMakeFiles/edit_cache.dir
+/home/peisen/fyp_sim/build/sam_bot_nav2_gz/CMakeFiles/rebuild_cache.dir
+/home/peisen/fyp_sim/build/sam_bot_nav2_gz/CMakeFiles/list_install_components.dir
+/home/peisen/fyp_sim/build/sam_bot_nav2_gz/CMakeFiles/install.dir
+/home/peisen/fyp_sim/build/sam_bot_nav2_gz/CMakeFiles/install/local.dir
+/home/peisen/fyp_sim/build/sam_bot_nav2_gz/CMakeFiles/install/strip.dir

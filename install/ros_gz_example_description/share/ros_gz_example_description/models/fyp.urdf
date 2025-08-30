@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<robot name="diff_drive_tf" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- Base link is your chassis -->
+  <link name="chassis"/>
+  <link name="imu_link"/>
+
+  <!-- A convenience mounting frame for cameras (your stereo_rig_link in SDF) -->
+  <link name="stereo_rig_link"/>
+
+  <!-- Optical frames that cuVSLAM/NVBlox will consume -->
+  <link name="stereo_left_optical_frame"/>
+  <link name="stereo_right_optical_frame"/>
+  <link name="camera_0_optical_frame"/>
+
+  <!-- === Fixed joints matching your SDF poses === -->
+
+  <!-- base (=chassis) -> stereo_rig_link : (0.12, 0.0, 0.15) -->
+  <joint name="chassis_to_stereo_rig" type="fixed">
+    <parent link="chassis"/>
+    <child  link="stereo_rig_link"/>
+    <origin xyz="0.12 0.0 0.15" rpy="0 0 0"/>
+  </joint>
+
+  <!-- base -> IMU : (0, 0, 0.06) -->
+  <joint name="chassis_to_imu" type="fixed">
+    <parent link="chassis"/>
+    <child  link="imu_link"/>
+    <origin xyz="0 0 0.06" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Optical frames use ROS optical convention: Z forward, X right, Y down.
+       That rotation is RPY = (-pi/2, 0, -pi/2). -->
+
+  <!-- Left cam at (x=0.12, y=+0.025, z=0.15) -->
+  <joint name="stereo_rig_to_left_optical" type="fixed">
+    <parent link="stereo_rig_link"/>
+    <child  link="stereo_left_optical_frame"/>
+    <origin xyz="0.0 0.025 0.0" rpy="-1.57079632679 0 -1.57079632679"/>
+  </joint>
+
+  <!-- Right cam at (x=0.12, y=-0.025, z=0.15) -->
+  <joint name="stereo_rig_to_right_optical" type="fixed">
+    <parent link="stereo_rig_link"/>
+    <child  link="stereo_right_optical_frame"/>
+    <origin xyz="0.0 -0.025 0.0" rpy="-1.57079632679 0 -1.57079632679"/>
+  </joint>
+
+  <!-- RGB-D at (x=0.13, y=0, z=0.15): stereo_rig (0.12,0,0.15) + offset (0.01,0,0) -->
+  <joint name="stereo_rig_to_rgbd_optical" type="fixed">
+    <parent link="stereo_rig_link"/>
+    <child  link="camera_0_optical_frame"/>
+    <origin xyz="0.01 0.0 0.0" rpy="-1.57079632679 0 -1.57079632679"/>
+  </joint>
+
+</robot>

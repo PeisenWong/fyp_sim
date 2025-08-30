@@ -1,0 +1,36 @@
+[0.005s] Invoking command in '/home/peisen/fyp_sim/build/ros_gz_example_gazebo': AMENT_PREFIX_PATH=/home/peisen/fyp_sim/install/ros_gz_example_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/peisen/fyp_sim/install/ros_gz_example_description:/opt/ros/humble GZ_SIM_RESOURCE_PATH=/home/peisen/fyp_sim/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake /home/peisen/fyp_sim/src/ros_gz_example_gazebo -DBUILD_TESTING=ON -DCMAKE_INSTALL_PREFIX=/home/peisen/fyp_sim/install/ros_gz_example_gazebo
+[0.044s] -- The C compiler identification is GNU 11.4.0
+[0.084s] -- The CXX compiler identification is GNU 11.4.0
+[0.088s] -- Detecting C compiler ABI info
+[0.131s] -- Detecting C compiler ABI info - done
+[0.136s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.136s] -- Detecting C compile features
+[0.136s] -- Detecting C compile features - done
+[0.138s] -- Detecting CXX compiler ABI info
+[0.189s] -- Detecting CXX compiler ABI info - done
+[0.193s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.193s] -- Detecting CXX compile features
+[0.194s] -- Detecting CXX compile features - done
+[0.195s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.290s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.345s] -- Found ros_gz_example_description: 0.0.0 (/home/peisen/fyp_sim/install/ros_gz_example_description/share/ros_gz_example_description/cmake)
+[0.354s] -- Configuring incomplete, errors occurred!
+[0.354s] See also "/home/peisen/fyp_sim/build/ros_gz_example_gazebo/CMakeFiles/CMakeOutput.log".
+[0.354s] [31mCMake Error at CMakeLists.txt:13 (find_package):
+[0.354s]   By not providing "Findgz-cmake3.cmake" in CMAKE_MODULE_PATH this project
+[0.354s]   has asked CMake to find a package configuration file provided by
+[0.354s]   "gz-cmake3", but CMake did not find one.
+[0.354s] 
+[0.354s]   Could not find a package configuration file provided by "gz-cmake3" with
+[0.354s]   any of the following names:
+[0.354s] 
+[0.354s]     gz-cmake3Config.cmake
+[0.355s]     gz-cmake3-config.cmake
+[0.355s] 
+[0.355s]   Add the installation prefix of "gz-cmake3" to CMAKE_PREFIX_PATH or set
+[0.355s]   "gz-cmake3_DIR" to a directory containing one of the above files.  If
+[0.355s]   "gz-cmake3" provides a separate development package or SDK, be sure it has
+[0.355s]   been installed.
+[0.355s] 
+[0.355s] [0m
+[0.357s] Invoked command in '/home/peisen/fyp_sim/build/ros_gz_example_gazebo' returned '1': AMENT_PREFIX_PATH=/home/peisen/fyp_sim/install/ros_gz_example_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/peisen/fyp_sim/install/ros_gz_example_description:/opt/ros/humble GZ_SIM_RESOURCE_PATH=/home/peisen/fyp_sim/install/ros_gz_example_description/share/ros_gz_example_description/models /usr/bin/cmake /home/peisen/fyp_sim/src/ros_gz_example_gazebo -DBUILD_TESTING=ON -DCMAKE_INSTALL_PREFIX=/home/peisen/fyp_sim/install/ros_gz_example_gazebo
